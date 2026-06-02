@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Area of Triangle</title>
+</head>
+
+<body>
+
+    <h2>Calculate Area of Triangle</h2>
+
+    <div id="base"></div>
+    <div id="height"></div>
+    <div id="result"></div>
+
+    <script>
+
+
+        let base = parseFloat(prompt("Enter the base of triangle:"));
+        let height = parseFloat(prompt("Enter the height of triangle:"));
+
+
+        let area = 0.5 * base * height;
+
+
+        document.getElementById("base").innerHTML =
+            "<h3>Base = " + base + "</h3>";
+
+        document.getElementById("height").innerHTML =
+            "<h3>Height = " + height + "</h3>";
+
+        document.getElementById("result").innerHTML =
+            "<h3>Area of Triangle = " + area + "</h3>";
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Interest</title>
+</head>
+
+<body>
+
+    <h2>Simple Interest Calculator</h2>
+
+    <div id="result"></div>
+
+    <script>
+
+        let p = parseFloat(prompt("Enter Principal Amount:"));
+        let r = parseFloat(prompt("Enter Rate:"));
+        let t = parseFloat(prompt("Enter Time:"));
+
+        let si = (p * r * t) / 100;
+
+        document.getElementById("result").innerHTML =
+            "<h3>Simple Interest = " + si + "</h3>";
+
+    </script>
+
+</body>
+
+</html>

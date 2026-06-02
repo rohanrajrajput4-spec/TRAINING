@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Character Check</title>
+</head>
+
+<body>
+
+    <h2>Check Character Type</h2>
+
+    <div id="result"></div>
+
+    <script>
+
+        let ch = prompt("Enter any character:");
+
+        if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) {
+
+            document.getElementById("result").innerHTML =
+                "<h3>It is an Alphabet</h3>";
+
+        }
+
+        else if (ch >= '0' && ch <= '9') {
+
+            document.getElementById("result").innerHTML =
+                "<h3>It is a Digit</h3>";
+
+        }
+
+        else {
+
+            document.getElementById("result").innerHTML =
+                "<h3>It is a Special Character</h3>";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

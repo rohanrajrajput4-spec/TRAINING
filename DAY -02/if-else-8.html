@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Alphabet Check</title>
+</head>
+
+<body>
+
+    <h2>Alphabet Checker</h2>
+
+    <div id="result"></div>
+
+    <script>
+
+        let ch = prompt("Enter a character:");
+
+        if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) {
+
+            document.getElementById("result").innerHTML =
+                "<h3>It is an Alphabet</h3>";
+
+        }
+
+        else {
+
+            document.getElementById("result").innerHTML =
+                "<h3>It is not an Alphabet</h3>";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Leap Year</title>
+</head>
+
+<body>
+
+    <h2>Check Leap Year</h2>
+
+    <div id="result"></div>
+
+    <script>
+
+        let year = parseInt(prompt("Enter a year:"));
+
+        if (year % 4 == 0) {
+
+            document.getElementById("result").innerHTML =
+                "<h3>Leap Year</h3>";
+
+        }
+
+        else {
+
+            document.getElementById("result").innerHTML =
+                "<h3>Not a Leap Year</h3>";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

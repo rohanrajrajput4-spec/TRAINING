@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Name Input Example</title>
+</head>
+<body>
+
+    <h2>Enter Your Name</h2>
+
+    <input type="text" id="nameInput" placeholder="Enter your name">
+
+    <button onclick="printName()">Submit</button>
+
+    <p id="output"></p>
+
+    <script>
+        function printName() {
+            let name = document.getElementById("nameInput").value;
+            document.getElementById("output").innerHTML = "Hello, " + name;
+        }
+    </script>
+
+</body>
+</html>

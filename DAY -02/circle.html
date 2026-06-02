@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Area of Circle</title>
+</head>
+
+<body>
+
+    <h2>Calculate Area of a Circle</h2>
+
+    <div id="radius"></div>
+
+    <div id="result"></div>
+    
+    <script>
+
+
+        let radius = parseFloat(prompt("Enter the radius:"));
+
+
+        let area = 3.14 * radius * radius;
+
+
+        document.getElementById("radius").innerHTML = "<h3>Radius = " + radius + "</h3>";
+        document.getElementById("result").innerHTML += "<h3>Area = " + area + "</h3>";
+
+    </script>
+
+</body>
+
+</html>

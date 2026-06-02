@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Swap Numbers</title>
+</head>
+
+<body>
+
+    <h2>Swap Without Third Variable</h2>
+
+    <div id="result"></div>
+
+    <script>
+
+        let a = parseInt(prompt("Enter first number:"));
+        let b = parseInt(prompt("Enter second number:"));
+
+        a = a + b;
+        b = a - b;
+        a = a - b;
+
+        document.getElementById("result").innerHTML =
+            "<h3>After Swapping: a = " + a + ", b = " + b + "</h3>";
+
+    </script>
+
+</body>
+
+</html>

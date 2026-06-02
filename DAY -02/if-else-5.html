@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Temperature Check</title>
+</head>
+
+<body>
+
+    <h2>Temperature Checker</h2>
+
+    <div id="result"></div>
+
+    <script>
+
+        let temp = parseFloat(prompt("Enter body temperature:"));
+
+        if (temp <= 98.6) {
+
+            document.getElementById("result").innerHTML =
+                "<h3>Temperature is Normal</h3>";
+
+        }
+
+        else {
+
+            document.getElementById("result").innerHTML =
+                "<h3>Fever Detected</h3>";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

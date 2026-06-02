@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Digit Check</title>
+</head>
+
+<body>
+
+    <h2>Single or Multi Digit Checker</h2>
+
+    <div id="result"></div>
+
+    <script>
+
+        let num = parseInt(prompt("Enter a number:"));
+
+        if (num >= -9 && num <= 9) {
+
+            document.getElementById("result").innerHTML =
+                "<h3>Single Digit Number</h3>";
+
+        }
+
+        else {
+
+            document.getElementById("result").innerHTML =
+                "<h3>Multi Digit Number</h3>";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
